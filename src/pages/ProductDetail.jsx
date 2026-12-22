@@ -75,6 +75,32 @@ export default function ProductDetail() {
                     <SpecRow key={spec.label} label={spec.label} value={spec.value} />
                   ))}
                 </div>
+              ) : product.sections ? (
+                <div className="detail-sections">
+                  {product.sections.map((section) => {
+                    const List = section.ordered ? 'ol' : 'ul'
+                    return (
+                      <div key={section.title} className="detail-section">
+                        <h3 className="detail-section-title">{section.title}</h3>
+                        {section.intro && <p className="detail-section-intro">{section.intro}</p>}
+                        {section.items && (
+                          <List className="detail-bullets">
+                            {section.items.map((item, i) => (
+                              <li key={i}>
+                                {typeof item === 'string' ? item : (
+                                  <>
+                                    <strong>{item.label}</strong>
+                                    {item.text && <> {item.text}</>}
+                                  </>
+                                )}
+                              </li>
+                            ))}
+                          </List>
+                        )}
+                      </div>
+                    )
+                  })}
+                </div>
               ) : (
                 <ul className="detail-bullets">
                   {product.bullets.map((b, i) => (
