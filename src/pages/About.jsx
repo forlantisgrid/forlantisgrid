@@ -27,6 +27,17 @@ const PILLARS = [
   },
 ]
 
+const PORTFOLIO = [
+  { label: 'Medium Voltage Switchgear', text: 'Metal-clad and metal-enclosed switchgear from 4.16 kV to 38 kV.' },
+  { label: 'Low Voltage Power Distribution', text: 'Metal-enclosed switchgear, switchboards, panelboards, and industrial control panels.' },
+  { label: 'Prefabricated Modular Power Distribution Centers', text: 'Factory-integrated electrical houses (e-Houses), modular substations, and integrated power distribution systems.' },
+  { label: 'Pad-Mounted Power Transformers', text: 'Voltage ratings up to 40.5 kV and power ratings up to 7,500 kVA.' },
+  { label: 'Solid-State Transformers (SST)', text: 'Next-generation power conversion and intelligent power distribution technologies.' },
+  { label: 'Gas-Insulated Switchgear (GIS)', text: 'Compact, high-reliability gas-insulated switchgear solutions with voltage ratings up to 800 kV.' },
+  { label: 'High Voltage Substation Equipment', text: 'Power transformers, dead tank and live tank circuit breakers, instrument transformers, surge arresters, and disconnect switches.' },
+  { label: 'Advanced Energy & Grid Solutions', text: 'Vanadium flow batteries and synchronous condensers.' },
+]
+
 export default function About() {
   return (
     <div>
@@ -42,23 +53,45 @@ export default function About() {
         <div className="container about-body">
           <div className="about-text">
             <span className="section-eyebrow">Who We Are</span>
-            <h2 className="about-section-title">Critical Power Infrastructure Solutions</h2>
+            <h2 className="about-section-title">Integrated Power Solutions for Critical Electrical Infrastructure</h2>
             <p>
-              Forlantis Power Solutions supplies utility-grade substation equipment designed to meet international standards for utilities, 
-              EPC contractors, data centers, renewable energy projects, and industrial facilities. Our products are engineered for reliability, 
-              safety, and long-term performance, helping customers build dependable power infrastructure worldwide.            
+              Forlantis Power Solutions is a provider of engineered electrical equipment and integrated power
+              distribution solutions, specializing in medium- and low-voltage switchgear, prefabricated modular
+              power distribution centers, advanced transformer technologies, Gas-Insulated Switchgear (GIS),
+              and high-voltage substation equipment.
             </p>
             <p>
-              Our role is to bridge qualified global manufacturers with execution-focused local support:
-              reducing technical, manufacturing, schedule, and quality risks from first specification
-              through final commissioning. We don\'t just supply equipment; we manage the full delivery.
+              Serving utilities, EPC contractors, data centers, renewable energy projects, industrial facilities,
+              and mission-critical infrastructure, we deliver reliable, scalable, and cost-effective power
+              solutions across the entire electrical power delivery chain.
+            </p>
+            <p>Our comprehensive product portfolio includes:</p>
+            <ul className="about-portfolio">
+              {PORTFOLIO.map((item) => (
+                <li key={item.label}>
+                  <strong>{item.label}:</strong> {item.text}
+                </li>
+              ))}
+            </ul>
+            <p>
+              By combining qualified global manufacturing capabilities with local engineering expertise, project
+              management, quality assurance, and technical support, we help customers minimize technical,
+              manufacturing, quality, and delivery risks throughout the entire project lifecycle, from initial
+              specification and engineering through manufacturing, factory acceptance testing, delivery, and
+              final commissioning.
             </p>
             <p>
-              Our portfolio spans nine equipment families: power transformers, dead tank circuit breakers,
-              gas-insulated switchgear (GIS), surge arresters, instrument transformers, padmount transformers,
-              solid state transformers, vanadium flow batteries, and synchronous condensers.
-              All products meet or exceed NEMA, IEEE/ANSI, DOE, CSA, and IEC standards.
+              Our equipment is designed and manufactured in accordance with applicable UL, IEEE, ANSI, NEMA, CSA,
+              DOE, and IEC standards and requirements, with a focus on safety, reliability, and long-term
+              operational performance.
             </p>
+            <div className="about-tagline">
+              <h3 className="about-tagline-title">We Don't Just Supply Equipment. We Manage the Full Delivery.</h3>
+              <p>
+                From Low Voltage Distribution to Ultra-High Voltage Transmission, Your Integrated Power
+                Infrastructure Partner.
+              </p>
+            </div>
           </div>
         </div>
       </section>

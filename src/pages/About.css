@@ -44,6 +44,39 @@
   margin: var(--space-3) 0 var(--space-6);
 }
 
+.about-portfolio {
+  list-style: disc;
+  padding-left: var(--space-6);
+  margin: 0 0 var(--space-5);
+  font: var(--text-body-lg);
+  color: var(--fg-secondary);
+}
+
+.about-portfolio li {
+  margin-bottom: var(--space-3);
+}
+
+.about-portfolio strong {
+  color: var(--fg-primary);
+  font-weight: 600;
+}
+
+.about-tagline {
+  margin-top: var(--space-8);
+  padding-left: var(--space-5);
+  border-left: 3px solid var(--gold-500);
+}
+
+.about-tagline-title {
+  font: var(--text-h3);
+  color: var(--fg-primary);
+  margin: 0 0 var(--space-3);
+}
+
+.about-tagline p {
+  margin: 0;
+}
+
 /* Pillars */
 .about-pillars-section {
   padding: var(--space-20) 0;
