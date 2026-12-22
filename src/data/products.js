@@ -68,7 +68,7 @@ export const PRODUCTS = [
     badge: 'Up to 1,100 kV',
     lead: '20K+ bays',
     description: 'Modular, compact design with one of the lowest average fault rates globally. 20,000+ bays delivered.',
-    image: BASE + 'insulators-daysky-1.png',
+    image: BASE + 'gis-switchgear-hall.png',
     eyebrow: 'Gas-Insulated Switchgear (GIS)',
     title: 'Up to 1,100 kV · 20,000+ Bays Delivered',
     lede: 'One of the lowest fault rates globally. Modular design flexibility for the most demanding transmission and substation applications.',
@@ -455,7 +455,7 @@ export const PRODUCTS = [
     badge: 'Up to 3 MVA',
     lead: '97.9% efficiency',
     description: 'One of the first commercially operational SSTs in the world. 60% reduced footprint, 97.9% component efficiency.',
-    image: BASE + 'blueprint-jobsite-1.png',
+    image: BASE + 'sst-black-cabinets-lineup.png',
     eyebrow: 'Solid State Transformers',
     title: 'Up to 3 MVA · 97.9% Component Efficiency',
     lede: 'One of the first applications of the world, operational since 2018, over 60 sets delivered/ordered. Capacity up to 3 MVA, AC voltage up to 34.5 kV, DC output up to 1,000 V.',
@@ -499,7 +499,7 @@ export const PRODUCTS = [
     badge: '3 GWh+ Deployed',
     lead: '25,000+ cycles',
     description: 'Water-based electrolyte, zero thermal runaway risk, 100% recyclable. 3 GWh+ deployed globally.',
-    image: BASE + 'substation-dusk-2.png',
+    image: BASE + 'vanadium-container-farm.png',
     eyebrow: 'Vanadium Flow Batteries',
     title: 'Long-Duration Storage · 3 GWh+ Deployed',
     lede: 'Vanadium redox flow batteries with 25+ year service life, 25,000+ cycles, and zero thermal runaway risk. Safe, scalable grid-scale energy storage.',
@@ -544,7 +544,7 @@ export const PRODUCTS = [
     badge: '300 MVAR',
     lead: '<0.5s response',
     description: 'Short-circuit power, rotational inertia, and fast reactive power compensation for renewable-heavy grids.',
-    image: BASE + 'substation-dusk-wide.png',
+    image: BASE + 'synchronous-condenser-render.png',
     eyebrow: 'Synchronous Condensers',
     title: 'Up to 300 MVAR · <0.5s Voltage Response',
     lede: 'Utility-grade synchronous condensers providing short-circuit power, inertia, and reactive power compensation. Critical for grid stabilization as renewable penetration increases.',
@@ -590,7 +590,15 @@ export const PRODUCTS = [
 
 // Aliases for backward compatibility
 export const products = PRODUCTS
-export const featuredProducts = PRODUCTS.slice(0, 3)
+const FEATURED_SLUGS = [
+  'power-transformers',
+  'dead-tank-circuit-breakers',
+  'gas-insulated-switchgear',
+  'mv-metal-clad-switchgear',
+  'lv-switchgear-panel-boards-mcc',
+  'modular-power-distribution-center',
+]
+export const featuredProducts = FEATURED_SLUGS.map((slug) => PRODUCTS.find((p) => p.slug === slug))
 export const specs = [
   { label: 'Voltage Rating', value: 'Up to 1,100 kV' },
   { label: 'Capacity Range', value: '45–7,500 kVA' },

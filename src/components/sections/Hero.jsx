@@ -10,7 +10,7 @@ export default function Hero() {
       <div className="container hero-content">
         <span className="section-eyebrow">Forlantis Power Solutions</span>
         <h1 className="hero-title">
-          Substation Equipment<br />Solutions
+          Transmission and Distribution<br />Solutions
         </h1>
         <p className="hero-sub">
           Utility-grade Power Equipment. Proven Performance. Trusted Solutions.
