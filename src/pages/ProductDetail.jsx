@@ -173,7 +173,10 @@ export default function ProductDetail() {
         <section className="detail-gallery">
           <div className="container">
             <h2 className="section-title">Gallery</h2>
-            <div className="detail-gallery-grid">
+            <div
+              className="detail-gallery-grid"
+              style={product.galleryColumns ? { '--gallery-cols': product.galleryColumns } : undefined}
+            >
               {product.gallery.map((item, i) => (
                 <figure
                   key={item.src}
